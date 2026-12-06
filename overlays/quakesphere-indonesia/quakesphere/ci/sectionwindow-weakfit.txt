@@ -1,0 +1,7 @@
+                if (rawFit != null) {
+                    "The ${rawFit.n} quakes deeper than 70 km here do not line up in one sheet " +
+                        "(R² ${String.format(Locale.US, "%.2f", rawFit.r2)}), so no dip is shown. Real slabs can bend, tear " +
+                        "or hang almost straight down; try a shorter slice or draw your own cut."
+                } else {
+                    "Fewer than 8 quakes deeper than 70 km here, so no dip is fitted. Lower the magnitude filter or widen the slice."
+                }
