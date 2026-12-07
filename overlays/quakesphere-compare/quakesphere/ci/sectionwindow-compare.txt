@@ -1,0 +1,4 @@
+    if (SlabCompareStore.on) {
+        SlabCompareView(modifier)
+        return
+    }

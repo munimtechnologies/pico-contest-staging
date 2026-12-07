@@ -1,0 +1,5 @@
+        Button(onClick = {
+            stopTour(state)
+            showSection(SectionStore.section ?: Sections.presets.first())
+            SlabCompareStore.on = true
+        }) { Text("Compare the plates side by side", fontSize = 14.sp) }
