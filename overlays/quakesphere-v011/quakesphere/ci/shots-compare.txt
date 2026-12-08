@@ -1,0 +1,3 @@
+138   caption Sinking plates side by side at one scale: Indonesia's plunges at nearly 70 degrees, Japan's slides in at about 25.
+138.5 cmd compare
+149   cmd compare off
